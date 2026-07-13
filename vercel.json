@@ -1,5 +1,6 @@
 {
   "cleanUrls": true,
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/assets/fonts/(.*)",
@@ -12,6 +13,49 @@
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
+    },
+    {
+      "source": "/(uploads|screenshots|scraps)/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
     }
+  ],
+  "redirects": [
+    { "source": "/crevaison-tanger", "destination": "/crevaison-pneu-tanger/", "permanent": true },
+    { "source": "/crevaison-tanger/", "destination": "/crevaison-pneu-tanger/", "permanent": true },
+    { "source": "/crevaison-tanger.html", "destination": "/crevaison-pneu-tanger/", "permanent": true },
+    { "source": "/aeroport", "destination": "/depannage-aeroport-ibn-battouta-boukhalef-tanger/", "permanent": true },
+    { "source": "/aeroport/", "destination": "/depannage-aeroport-ibn-battouta-boukhalef-tanger/", "permanent": true },
+    { "source": "/aeroport.html", "destination": "/depannage-aeroport-ibn-battouta-boukhalef-tanger/", "permanent": true },
+    { "source": "/batterie-tanger", "destination": "/depannage-batterie-tanger/", "permanent": true },
+    { "source": "/batterie-tanger/", "destination": "/depannage-batterie-tanger/", "permanent": true },
+    { "source": "/batterie-tanger.html", "destination": "/depannage-batterie-tanger/", "permanent": true },
+    { "source": "/cap-spartel", "destination": "/depannage-cap-spartel-grottes-hercule/", "permanent": true },
+    { "source": "/cap-spartel/", "destination": "/depannage-cap-spartel-grottes-hercule/", "permanent": true },
+    { "source": "/cap-spartel.html", "destination": "/depannage-cap-spartel-grottes-hercule/", "permanent": true },
+    { "source": "/centreville", "destination": "/depannage-centreville-tanger/", "permanent": true },
+    { "source": "/centreville/", "destination": "/depannage-centreville-tanger/", "permanent": true },
+    { "source": "/centreville.html", "destination": "/depannage-centreville-tanger/", "permanent": true },
+    { "source": "/corniche-iberia", "destination": "/depannage-corniche-iberia-tanger/", "permanent": true },
+    { "source": "/corniche-iberia/", "destination": "/depannage-corniche-iberia-tanger/", "permanent": true },
+    { "source": "/corniche-iberia.html", "destination": "/depannage-corniche-iberia-tanger/", "permanent": true },
+    { "source": "/medina", "destination": "/depannage-medina-kasbah-tanger/", "permanent": true },
+    { "source": "/medina/", "destination": "/depannage-medina-kasbah-tanger/", "permanent": true },
+    { "source": "/medina.html", "destination": "/depannage-medina-kasbah-tanger/", "permanent": true },
+    { "source": "/tanger-med", "destination": "/depannage-tanger-med-zone-franche/", "permanent": true },
+    { "source": "/tanger-med/", "destination": "/depannage-tanger-med-zone-franche/", "permanent": true },
+    { "source": "/tanger-med.html", "destination": "/depannage-tanger-med-zone-franche/", "permanent": true },
+    { "source": "/ouverture-porte-tanger", "destination": "/ouverture-porte-vehicule-tanger/", "permanent": true },
+    { "source": "/ouverture-porte-tanger/", "destination": "/ouverture-porte-vehicule-tanger/", "permanent": true },
+    { "source": "/ouverture-porte-tanger.html", "destination": "/ouverture-porte-vehicule-tanger/", "permanent": true },
+    { "source": "/poids-lourd-tanger-med", "destination": "/remorquage-poids-lourd-tanger-med/", "permanent": true },
+    { "source": "/poids-lourd-tanger-med/", "destination": "/remorquage-poids-lourd-tanger-med/", "permanent": true },
+    { "source": "/poids-lourd-tanger-med.html", "destination": "/remorquage-poids-lourd-tanger-med/", "permanent": true },
+    { "source": "/contact.html", "destination": "/contact/", "permanent": true },
+    { "source": "/district.html", "destination": "/district/", "permanent": true },
+    { "source": "/emergency.html", "destination": "/emergency/", "permanent": true },
+    { "source": "/qui-sommes-nous.html", "destination": "/qui-sommes-nous/", "permanent": true },
+    { "source": "/service.html", "destination": "/service/", "permanent": true }
   ]
 }
