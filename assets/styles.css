@@ -79,7 +79,7 @@
   --font-body:'Public Sans',system-ui,sans-serif;
   --font-ar:'Tajawal',system-ui,sans-serif;
 
-  --maxw:1200px;
+  --maxw:1600px;
   --pad:clamp(20px,5vw,40px);
 }
 
@@ -245,7 +245,11 @@ p{margin:0;}
    ================================================================= */
 .hero{position:relative;background:var(--navy-800);color:var(--on-dark);overflow:hidden;
   margin-top:-74px;padding-top:74px;}
-.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;
+    background-image: url("../assets/ChatGPT\ Image\ Jul\ 19\,\ 2026\,\ 05_44_57\ PM.png");
+    background-size: cover;      /* wlla contain ila bghiti kamla tbban */
+    background-position: center;
+    background-repeat: no-repeat;}
 .hero-bg::before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;
   top:-280px;inset-inline-end:-200px;
   background:radial-gradient(circle,rgba(244,115,31,.22),transparent 62%);}
@@ -272,7 +276,7 @@ p{margin:0;}
 .hero-trust .stars{color:var(--orange-400);letter-spacing:2px;font-size:15px;}
 
 /* Hero media card */
-.hero-media{position:relative;}
+.hero-media{position:relative;max-height:400px;height:100%}
 .hero-photo{border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--sh-lg);
   aspect-ratio:3/2;
   width:100%;height:auto;display:block;object-fit:cover;object-position:center;}
@@ -650,7 +654,9 @@ p{margin:0;}
 /* =================================================================
    RESPONSIVE
    ================================================================= */
-@media (max-width:1024px){
+@media (max-width:1530px){
+  .hero-bg{background-image:none;}
+  .hero-media{display:none;}
   .svc-grid,.tst-grid{grid-template-columns:repeat(2,1fr);}
   .why-grid{grid-template-columns:repeat(2,1fr);}
   .hero-inner{grid-template-columns:1fr;}
@@ -1102,6 +1108,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* mobile: slightly tighter hero rhythm + premium dock shadow already set */
 @media (max-width:760px){
+
   .hero h1{letter-spacing:-.025em;}
   .proof-strip .wrap{gap:16px 22px;}
 }
